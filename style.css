@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.game-container {
+    background: #0f0f1e;
+    border: 3px solid #4a90e2;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 30px rgba(74, 144, 226, 0.5);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    font-size: 2.5em;
+    color: #4a90e2;
+    text-shadow: 0 0 10px rgba(74, 144, 226, 0.8);
+    margin-bottom: 10px;
+    letter-spacing: 3px;
+}
+
+.info-panel {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.9em;
+}
+
+.inventory, .status {
+    background: rgba(74, 144, 226, 0.1);
+    padding: 8px 15px;
+    border: 1px solid #4a90e2;
+    border-radius: 5px;
+}
+
+#inventory {
+    display: inline-block;
+    margin-left: 10px;
+    color: #ffd700;
+}
+
+#status {
+    color: #4a90e2;
+    font-weight: bold;
+}
+
+#gameCanvas {
+    display: block;
+    border: 2px solid #4a90e2;
+    background: #000;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
+
+.controls {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 0.85em;
+    color: #aaa;
+    line-height: 1.6;
+}
